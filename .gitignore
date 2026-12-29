@@ -1,0 +1,4 @@
+database/*.db
+uploads/*
+!uploads/.gitkeep
+!uploads/foto*.jpg

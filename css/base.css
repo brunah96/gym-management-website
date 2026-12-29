@@ -1,0 +1,51 @@
+/* BASE.CSS - Variables, Reset & Global Styles */
+:root {
+    --bg-main:         #18181b;
+    --bg-card:         #27272a;
+    --bg-input:        #3f3f46;
+    --bg-body:         #18181b;
+    --text-primary:    #f4f4f5;
+    --text-secondary:  #a1a1aa;
+    --text-main:       #f4f4f5;
+    --border-color:    #3f3f46;
+    --primary:         #7483c8;
+    --primary-hover:   #4f46e5;
+    --success:         #10b981;
+    --danger:          #ef4444;
+    --stars:           #f59e0b;
+    --gold:            #eab308;
+    --gold-bg:         rgba(234, 179, 8, 0.15);
+    --avatar-bg:       #1e3a8a;
+    --booking-color:   #ffffff;
+    --booking-hover:   #ffffff;
+    --badge-yoga-bg:      #e0e7ff;
+    --badge-yoga-txt:     #4338ca;
+    --badge-pilates-bg:   #d1fae5;
+    --badge-pilates-txt:  #047857;
+    --badge-hiit-bg:      #ffe4e6;
+    --badge-hiit-txt:     #be123c;
+    --badge-cycling-bg:   #cffafe;
+    --badge-cycling-txt:  #1e5978;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.5;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}

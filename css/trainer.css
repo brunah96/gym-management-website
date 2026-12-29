@@ -1,0 +1,310 @@
+/* TRAINER.CSS — Trainer listing & Details */
+
+
+/* General layout */
+
+.trainer-page {
+    margin-top: 2rem;
+    min-height: 80vh;
+}
+
+.page-title-detail {
+    margin-bottom: 2rem;
+}
+
+.page-title-left-align {
+    text-align: left;
+}
+
+
+/* Trainers grid (listing) */
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.trainer-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: transform 0.2s;
+    background: var(--bg-card);
+}
+
+.trainer-avatar-wrap {
+    margin-bottom: 15px;
+}
+
+/* Photo/avatar in listing */
+.trainer-photo-md {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary);
+}
+
+.trainer-avatar-md {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    background: var(--primary);
+    color: #000;
+    font-weight: bold;
+}
+
+.trainer-card-name {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: var(--text-main);
+}
+
+.trainer-username {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.trainer-specs {
+    margin-bottom: 20px;
+}
+
+.trainer-specs-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--primary);
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.trainer-specs-value {
+    font-size: 0.9rem;
+    color: var(--text-main);
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+
+/* Trainer detail */
+
+.trainer-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: left;
+}
+
+.trainer-profile-card {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 12px;
+}
+
+/* Photo/avatar in detail */
+.trainer-photo-lg {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+}
+
+.trainer-avatar-lg {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: #000;
+    font-weight: bold;
+}
+
+.trainer-detail-name {
+    color: var(--text-main);
+    margin-bottom: 5px;
+}
+
+.trainer-detail-spec {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.trainer-info {
+    border-top: 1px solid var(--border-color);
+    width: 100%;
+    padding-top: 15px;
+    text-align: left;
+}
+
+.trainer-info-label {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    letter-spacing: 0.5px;
+}
+
+.trainer-certs {
+    color: var(--primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.trainer-bio-text {
+    color: var(--text-main);
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+
+/* Trainer classes */
+
+.trainer-section-title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+}
+
+.trainer-classes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.trainer-class-card {
+    padding: 1.25rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+}
+
+.trainer-class-name {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+.trainer-class-type {
+    display: inline-block;
+    font-size: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+}
+
+.trainer-class-meta {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+/* Trainer reviews */
+
+.trainer-reviews-section {
+    margin-top: 10px;
+}
+
+.reviews-section-title {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.btn-review-spacing {
+    margin-bottom: 25px;
+    display: inline-block;
+}
+
+/* Stats (class count, reviews, etc.) */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.stat-box strong {
+    font-size: 1.2rem;
+    display: block;
+}
+
+.stat-box span {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+
+/* Used in trainer card on schedule */
+
+.trainer-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.trainer-main-info {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.trainer-avatar {
+    width: 64px;
+    height: 64px;
+    background: #e0e7ff;
+    color: #4338ca;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.trainer-name h2 { font-size: 1.2rem; }
+
+.trainer-name p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.trainer-tags {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.trainer-bio {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}

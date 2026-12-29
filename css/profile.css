@@ -1,0 +1,305 @@
+/* PROFILE.CSS — Profile, Edit Profile, Membership & Bookings */
+
+
+/* Profile view */
+
+.profile-card {
+    text-align: center;
+    padding: 48px;
+    max-width: 520px;
+    margin: 40px auto;
+    border-radius: 16px;
+}
+
+.profile-card-layout {
+    max-width: 500px;
+    margin: 2rem auto;
+    text-align: left;
+}
+
+.profile-photo-lg {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--border-color);
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 2px solid var(--primary);
+}
+
+.profile-name {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+.profile-info p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: white;
+}
+
+.profile-meta {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+
+/* Membership */
+
+.membership-section {
+    border-top: 1px dashed var(--border-color);
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.membership-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.membership-form-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.membership-hint {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.membership-title {
+    font-size: 1rem;
+    color: var(--primary);
+    margin: 0 0 10px 0;
+}
+
+.membership-info {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+
+/* Edit profile */
+
+.edit-profile,
+.edit-profile-container {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 48px;
+    border-radius: 16px;
+    background: var(--bg-card);
+}
+
+.edit-profile-container .form-group {
+    gap: 2px;
+    margin-bottom: 16px;
+}
+
+.edit-profile h2 {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+
+.edit-profile form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.edit-profile label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.edit-profile input[type="text"],
+.edit-profile input[type="password"],
+.edit-profile input[type="file"] {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: white;
+    font-size: 1rem;
+}
+
+.edit-profile input[type="file"] {
+    padding: 10px;
+}
+
+.edit-profile .btn {
+    margin-top: 12px;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.edit-profile .btn:hover {
+    background: var(--primary-hover);
+}
+
+.trainer-profile-section {
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 1px dashed var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.trainer-profile-subtitle {
+    font-size: 1rem;
+    color: var(--primary);
+}
+
+
+/* Login */
+
+.login-header {
+    text-align: center;
+    margin: 15vh auto 24px auto;
+}
+
+.login-header h1 {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.login-header p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.login-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 24px auto;
+}
+
+.login-tabs .btn {
+    background: var(--bg-card);
+}
+
+.login-tabs .btn.active {
+    background: var(--bg-input);
+    border-color: var(--text-secondary);
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.login-form .btn-submit {
+    background: var(--bg-input);
+    padding: 12px;
+    margin-top: 8px;
+}
+
+.forgot-pass {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+.error-msg {
+    color: var(--danger);
+    text-align: center;
+    margin-bottom: 10px;
+} 
+
+
+/* Bookings (my_reservations) */
+
+.bookings-card {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.booking-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-item {
+    padding: 16px;
+    background: var(--bg-body);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.booking-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.booking-time {
+    color: var(--booking-color);
+    font-weight: bold;
+    text-align: right;
+    font-size: 0.85rem;
+    margin-right: 10px;
+}
+.container-short {
+    min-height: calc(100vh - 120px);
+}

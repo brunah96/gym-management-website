@@ -1,0 +1,246 @@
+/* SCHEDULE.CSS — Schedule & Classes page */
+
+
+/* Page title */
+
+.page-title {
+    margin-bottom: 16px;
+}
+
+.page-title h1 {
+    font-size: 1.5rem;
+}
+
+.page-title p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+
+/* Filters */
+
+.filters-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.filter-tags {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.filter-list {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-list .btn {
+    border-radius: 20px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.filter-list .btn.active {
+    border-color: var(--text-primary);
+}
+
+.filter-label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    align-self: center;
+    margin-right: 8px;
+}
+
+.clear-date-btn {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    border-radius: 6px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    display: none;
+}
+
+
+/* Class list */
+
+.class-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 1.5rem;
+}
+
+.class-item {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.class-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.class-title-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.class-details {
+    display: flex;
+    gap: 16px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.class-details-spaced {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.class-trainer {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+}
+
+.trainer-img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--primary);
+}
+
+.class-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+    justify-content: flex-end;
+}
+
+.btn-unenroll {
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    cursor: pointer;
+}
+
+
+/* Progress bar (occupancy) */
+
+.progress-wrap {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.progress-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.progress-bar-bg {
+    height: 4px;
+    background: var(--bg-main);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--success);
+}
+
+.progress-fill.full {
+    background: var(--danger);
+    width: 100%;
+}
+
+
+/* Roster (enrolled members list) */
+
+.roster-section {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.roster-toggle-btn,
+.toggle-roster-btn {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.roster-list {
+    display: none;
+    margin-top: 10px;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.roster-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.roster-item {
+    font-size: 0.85rem;
+    color: var(--text-main);
+    display: flex;
+    justify-content: space-between;
+    background: var(--bg-body);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.roster-title {
+    font-size: 0.8rem;
+    margin-bottom: 6px;
+    color: var(--text-secondary);
+}
+
+.roster-empty {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-style: italic;
+    margin: 0;
+}
+
+.roster-username {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+/* Class edit form */
+
+.class-edit-actions { display: flex; gap: 10px; }
+.class-edit-cancel  { flex: 1; text-align: center; }
+.class-edit-save    { flex: 2; }

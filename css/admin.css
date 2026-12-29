@@ -1,0 +1,30 @@
+/* ADMIN.CSS - Administration Panel Styles */
+
+.admin-card {
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--primary);
+    background: var(--bg-card);
+}
+
+.stat-box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 2rem;
+}
+
+.stat-box-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+
+.user-username { 
+    color: var(--text-secondary); 
+    font-size: 0.85rem; 
+}
